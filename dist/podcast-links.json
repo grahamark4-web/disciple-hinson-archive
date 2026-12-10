@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T22:03:39.252501+00:00",
+  "updatedAt": "2026-12-10T01:05:19.018355+00:00",
   "links": {
     "6acecaaaa084835195bcff87": {
       "apple": "https://podcasts.apple.com/us/podcast/271-on-gospel-infrastructure/id1451438119?i=1000796345703&uo=4",
@@ -320,6 +320,10 @@
     "6af41761fbc99c0681de2893": {
       "apple": "https://podcasts.apple.com/us/podcast/273-on-the-wolof-bible-translation/id1451438119?i=1000801267422&uo=4",
       "spotify": "https://open.spotify.com/episode/2au5o3PWeuG2pmGVNyN9dM"
+    },
+    "6b18de808f00d42fb5e0ceed": {
+      "apple": "https://podcasts.apple.com/us/podcast/274-part-time-theologians-on-translation-theory/id1451438119?i=1000806610238&uo=4",
+      "spotify": "https://open.spotify.com/episode/2XxgSzmg11QyDxl17devt9"
     }
   }
 }
