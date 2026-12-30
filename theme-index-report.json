@@ -1,8 +1,52 @@
 {
-  "episodes": 291,
-  "tagged": 291,
+  "episodes": 292,
+  "tagged": 292,
   "episodesForReview": [],
   "evidence": [
+    {
+      "id": "6b346c9b1e52c376984f12e5",
+      "title": "275 — Ministry Update: Pastoral Internship Reflections 2026",
+      "themes": [
+        "biography and testimony",
+        "missions strategy",
+        "pastoral training",
+        "church"
+      ],
+      "evidence": {
+        "biography and testimony": {
+          "title": true,
+          "notes": true,
+          "publisherTags": false,
+          "noteEvidence": [
+            "in this ministry update episode, tanner sits down with rolly, benaiah, hunter, and jeromy to hear reflections from their year in hinson's pastoral internship."
+          ]
+        },
+        "missions strategy": {
+          "title": true,
+          "notes": true,
+          "publisherTags": false,
+          "noteEvidence": [
+            "in this ministry update episode, tanner sits down with rolly, benaiah, hunter, and jeromy to hear reflections from their year in hinson's pastoral internship."
+          ]
+        },
+        "pastoral training": {
+          "title": true,
+          "notes": true,
+          "publisherTags": false,
+          "noteEvidence": [
+            "in this ministry update episode, tanner sits down with rolly, benaiah, hunter, and jeromy to hear reflections from their year in hinson's pastoral internship."
+          ]
+        },
+        "church": {
+          "title": false,
+          "notes": true,
+          "publisherTags": false,
+          "noteEvidence": [
+            "hear what they learned, how they grew, and what they want to encourage the church with as the year comes to a close."
+          ]
+        }
+      }
+    },
     {
       "id": "6b18de808f00d42fb5e0ceed",
       "title": "274 — Part-Time Theologians: On Translation Theory",
@@ -2215,8 +2259,8 @@
       "title": "221 - Covenant with Abraham",
       "themes": [
         "covenant",
-        "Scripture",
-        "Jesus Christ"
+        "Jesus Christ",
+        "Scripture"
       ],
       "evidence": {
         "covenant": {
@@ -2229,20 +2273,20 @@
             "the better we understand this covenant, the better we understand the story of scripture and how it points to jesus christ the true seed of abraham who makes us children of abraham by faith."
           ]
         },
+        "Jesus Christ": {
+          "title": false,
+          "notes": true,
+          "publisherTags": false,
+          "noteEvidence": [
+            "the better we understand this covenant, the better we understand the story of scripture and how it points to jesus christ the true seed of abraham who makes us children of abraham by faith."
+          ]
+        },
         "Scripture": {
           "title": false,
           "notes": true,
           "publisherTags": false,
           "noteEvidence": [
             "however, this episode concisely guides us through the covenant with abraham and helps us understand god's word and his promises better.",
-            "the better we understand this covenant, the better we understand the story of scripture and how it points to jesus christ the true seed of abraham who makes us children of abraham by faith."
-          ]
-        },
-        "Jesus Christ": {
-          "title": false,
-          "notes": true,
-          "publisherTags": false,
-          "noteEvidence": [
             "the better we understand this covenant, the better we understand the story of scripture and how it points to jesus christ the true seed of abraham who makes us children of abraham by faith."
           ]
         }
